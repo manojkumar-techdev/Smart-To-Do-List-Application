@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Learn Python Everyday From 1st December 2026",
+        "priority": "Very High",
+        "completed": false
+    },
+    {
+        "title": "Learn Java Everyday From 1st December 2026 Between 7 pm to 9 pm",
+        "priority": "High",
+        "completed": false
+    },
+    {
+        "title": "Learn C++ Everyday From 1st December 2026 Between 7 pm to 9 pm",
+        "priority": "High",
+        "completed": false
+    }
+]
