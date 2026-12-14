@@ -206,6 +206,7 @@ The `file_handler.py` module provides two main functions:
 - `save_tasks(tasks)` – Saves the updated task list.
 
 ## 🏗️ System Architecture
+<img width="1920" height="1080" alt="System_Architecture" src="https://github.com/user-attachments/assets/81e608ed-8d64-4ecd-befb-859273d25e15" />
 
 The application follows a modular, layered architecture:
 
