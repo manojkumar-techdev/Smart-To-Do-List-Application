@@ -247,7 +247,7 @@ This project is available for educational and personal use. A formal open-source
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Manoj Kumar**
 
 GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
 
