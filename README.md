@@ -14,11 +14,9 @@ Task information is stored locally in a JSON file, allowing tasks to remain avai
 
 - **Add Tasks:** Create new tasks quickly and easily.
 - **Priority Management:** Assign five different priority levels:
-  - Very Low
   - Low
   - Medium
   - High
-  - Very High
 - **Edit Tasks:** Update existing task descriptions and priorities.
 - **Complete Tasks:** Mark tasks as completed.
 - **Delete Tasks:** Remove tasks from the task list.
