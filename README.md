@@ -248,7 +248,7 @@ This project is available for educational and personal use. A formal open-source
 
 **Manoj Kumar**
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+GitHub: [My GitHub Profile](https://github.com/manojkumar-techdev))
 
 ---
 
