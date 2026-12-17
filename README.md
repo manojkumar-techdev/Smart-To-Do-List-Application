@@ -1,14 +1,14 @@
 # Smart To-Do List Application
 
-A simple and user-friendly desktop application built with **Python and Tkinter** to help users manage daily tasks, organize priorities, track completed activities and check current weather information in Berlin.
+A straightforward and easy-to-use desktop program made using **Tkinter and Python** that assists users in tracking completed chores, managing daily tasks, setting priorities, and checking Berlin's current weather conditions.
 
 ## 📌 Project Overview
 
-The Smart To-Do List is a Python-based desktop application designed to improve daily productivity and task organization.
+A desktop Python application called the Smart To-Do List was created to increase everyday efficiency and task organizing.
 
-Users can create tasks, assign priority levels, edit existing tasks, mark tasks as completed and delete tasks when they are no longer needed. The application also integrates the Open-Meteo Weather API to display current temperature information for Berlin.
+Tasks can be created, prioritized, edited, marked as finished, and deleted when no longer needed by users. Additionally, the program incorporates the Open-Meteo Weather API to show Berlin's current temperature data.
 
-Task information is stored locally in a JSON file, allowing tasks to remain available when the application is restarted.
+Because task data is kept locally in a JSON file, tasks can continue to be accessible even after the application is resumed.
 
 ## ✨ Features
 
